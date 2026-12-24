@@ -158,4 +158,4 @@ mkdocs serve             # http://127.0.0.1:8000
 
 ---
 
-© Vallarian. All rights reserved.
+© Tristarian. All rights reserved.

@@ -33,7 +33,7 @@ with the command, the seed and the raw rows beside it.
 | Needle recall, hard | 90.6% (326/360) | [bench](bench-reports/needle-hard/bench-report.md) |
 
 Every one of those numbers carries its caveat beside it in the report — and in the
-[README](https://github.com/VallarianConsulting/recruiting-context-layer) table,
+[README](https://github.com/tristarian/recruiting-context-layer) table,
 which is the honest version.
 
 ## Ground truth policy

@@ -2,7 +2,7 @@ site_name: recruiting-context-layer
 site_description: >-
   A context layer for an executive search firm: ingest, identity resolution,
   hybrid search, MCP, briefs — with every number measured by a script in the repo.
-repo_url: https://github.com/VallarianConsulting/recruiting-context-layer
+repo_url: https://github.com/tristarian/recruiting-context-layer
 docs_dir: docs
 
 theme:
